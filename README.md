@@ -29,7 +29,7 @@ Kingsuk Majumdar, PhD(EE)
 ```
 ## IEEE Citation (for users to copy)
 
-K. Majumdar, "Thesis_Template_UG_PG_BCREC: Professional LaTeX Thesis and Project Report Template for BCREC (UG/PG)," version 4.1.0, Zenodo, Mar. 2026. doi: 10.5281/zenodo.19153458. [Online]. Available: https://doi.org/10.5281/zenodo.19153458
+K. Majumdar, "Thesis_Template_UG_PG_BCREC: Professional LaTeX Thesis and Project Report Template for BCREC (UG/PG)," version 4.2.0, Zenodo, Mar. 2026. doi: 10.5281/zenodo.19153458. [Online]. Available: https://doi.org/10.5281/zenodo.19153458
 
 ---
 
@@ -42,7 +42,7 @@ K. Majumdar, "Thesis_Template_UG_PG_BCREC: Professional LaTeX Thesis and Project
                    Thesis and Project Report Template for BCREC (UG/PG)}},
   year         = {2026},
   month        = mar,
-  version      = {4.1.0},
+  version      = {4.2.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.19153458},
   howpublished = {\url{https://doi.org/10.5281/zenodo.19153458}}
